@@ -1,0 +1,28 @@
+# purpose
+* pdfテンプレートを手軽に利用するためのもの。
+* 大量のpdfを出力するためのもの。
+
+# Goal
+画像出力
+線出力(ページ内繰り返し、可変)
+矩形出力(繰り返し、可変)
+文字列出力(繰り返し)
+高速pdf生成(10ページ、500msec以内、1:テンプレートのみ、2:文字列置換,3)
+スレッドセーフ
+共通テンプレート(ヘッダやフッタなど)
+
+# howto
+
+Repty repty = new Repty("template.yaml");  
+#font load
+repty.init();  
+
+repty.createPage();  
+
+save
+
+# template format
+
+# dipendency library
+* pdfbox
+* snakeyaml
