@@ -24,5 +24,5 @@ save
 # template format
 
 # dipendency library
-* pdfbox
-* snakeyaml
+* [pdfbox](https://pdfbox.apache.org)
+* [snakeyaml](https://bitbucket.org/asomov/snakeyaml/wiki/Documentation)
