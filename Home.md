@@ -37,7 +37,7 @@ try (PDDocument document = new PDDocument() {
   repty.addKey("default");
   for (int i = 0; i < 10; i++) {
     // font load
-    repty.init();
+    repty.init(); // なくすためにはpdfboxの改修が必要、そのうちやる。
     // page1
     repty.addKey("page1");
     PDPage page1 = yamlPdf.createPage(paramMap);
