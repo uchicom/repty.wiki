@@ -1,3 +1,6 @@
+# about
+* snakeyamlとpdfboxを使って、PDFを出力する
+
 # purpose
 * pdfテンプレートを手軽に利用するためのもの。
 * 大量のpdfを出力するためのもの。
@@ -17,16 +20,41 @@
 * 文字列改行ok、英字スペース改行未対応
 * ビューア
 * リバースジェネレーター
+* TTCフォント指定(ファイル、jarリソース) 
+* 線種指定
+* ${変数名}置換
 
 # howto
 <pre>
-Repty repty = new Repty("template.yaml");  
-#font load
-repty.init();  
+// PDDocument new
+try (PDDocument document = new PDDocument() {
+  // Yaml new
+  Yaml yaml = new Yaml();
+  Template template = yaml.loadAs(new String(Files.readAllBytes(new File(args[0]).toPath())), Template.class);
+  // Repty new 
+  Repty repty= new Repty(document, template);
+  // common page config
+  repty.addKey("default");
+  for (int i = 0; i < 10; i++) {
+    // font load
+    repty.init();
+    // page1
+    repty.addKey("page1");
+    PDPage page1 = yamlPdf.createPage(paramMap);
+    // page2
+    repty.changeKey("page1", "page2");
+    PDPage page2 = yamlPdf.createPage(paramMap);
+    // remove page config
+    repty.removeKey("page2");
 
-repty.createPage();  
-
-save
+    // pddocument save
+    document.save(fos);
+    // remove all page
+    repty.removeAllPage();
+  }
+  repty.close();
+}
+  
 </pre>
 # template format
 <pre>ref:
