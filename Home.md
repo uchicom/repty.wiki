@@ -57,7 +57,7 @@ try (PDDocument document = new PDDocument() {
   
 </pre>
 # template format
-<pre>ref:
+<pre>resource:
  imageMap:
  lineMap:
  fontMap:
