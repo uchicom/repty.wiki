@@ -58,7 +58,8 @@ try (PDDocument document = new PDDocument() {
 </pre>
 # template format
 <pre>resource:
- imageMap:
+ imageMap: # 画像リソース
+  footer: [LOGO.png] #リソースファイルから取得
  lineMap:
  fontMap:
  colorMap:
@@ -73,8 +74,15 @@ drawMap:
    - values:
       - []
       - []
- page1:
+   - type: image # 画像埋め込み
+     key: footer # 画像リソース名
+     values: # どこにどうやってうめこむか
+      - [20,30] # x1=20,y1=30
+      - [20,30,40,50] # x1=20,y1=30,x2=40,y2=50
 </pre>
+
+## 
+
 # dipendency library
 * [pdfbox](https://pdfbox.apache.org)
 * [snakeyaml](https://bitbucket.org/asomov/snakeyaml/wiki/Documentation)
