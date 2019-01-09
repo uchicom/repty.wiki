@@ -84,6 +84,6 @@ drawMap:
 
 ## 
 
-# dipendency library
+# dependency library
 * [pdfbox](https://pdfbox.apache.org)
 * [snakeyaml](https://bitbucket.org/asomov/snakeyaml/wiki/Documentation)
