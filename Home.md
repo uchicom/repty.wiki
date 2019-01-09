@@ -25,7 +25,7 @@
 * ${変数名}置換
 
 # howto
-<pre>
+```
 // PDDocument new
 try (PDDocument document = new PDDocument() {
   // Yaml new
@@ -55,9 +55,10 @@ try (PDDocument document = new PDDocument() {
   repty.close();
 }
   
-</pre>
+```
 # template format
-<pre>resource:
+```
+resource:
  imageMap: # 画像リソース
   footer: [LOGO.png] #リソースファイルから取得
  lineMap:
@@ -79,7 +80,7 @@ drawMap:
      values: # どこにどうやってうめこむか
       - [20,30] # x1=20,y1=30
       - [20,30,40,50] # x1=20,y1=30,x2=40,y2=50
-</pre>
+```
 
 ## 
 
