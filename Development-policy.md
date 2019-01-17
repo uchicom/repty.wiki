@@ -2,10 +2,13 @@
 * As simple as possible.
 * It depends as little as possible
 
-## project facets
+## Language
+* Java
+
+## Project facets
 * maven
 
-## release
+## Release
 * maven central
 
 ## Operation check
@@ -14,5 +17,5 @@
 * pdfbox 2.0.12
 * snakeyaml 1.21
 
-## ci
+## CI
 * circleci 2.0 (openjdk:10-jdk-browsers)
