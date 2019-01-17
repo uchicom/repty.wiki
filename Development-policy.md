@@ -2,6 +2,9 @@
 * As simple as possible.
 * It depends as little as possible
 
+## project facets
+* maven
+
 ## release
 * maven central
 
