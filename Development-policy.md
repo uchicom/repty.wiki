@@ -6,10 +6,10 @@
 * maven central
 
 ## Operation check
-* windows10
-* openjdk11
-* pdfbox 1.11
-* snakeyaml
+* Windows10
+* openjdk
+* pdfbox 2.0.12
+* snakeyaml 1.21
 
 ## ci
-* circleci
+* circleci 2.0 (openjdk:10-jdk-browsers)
