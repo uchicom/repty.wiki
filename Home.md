@@ -1,5 +1,5 @@
 # about
-* snakeyamlとpdfboxを使って、PDFを出力する
+* This library output pdf by using snakeyaml and pdfbox.
 
 # purpose
 * pdfテンプレートを手軽に利用するためのもの。
