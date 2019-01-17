@@ -1,11 +1,11 @@
-# about
+# About
 * This library output pdf by using snakeyaml and pdfbox.
 
-# purpose
+# Purpose
 * pdfテンプレートを手軽に利用するためのもの。
 * 大量のpdfを出力するためのもの。
 
-# goal
+# Goal
 * 画像出力ok
 * 線出力(ページ内繰り返し、可変)ok
 * 矩形出力(繰り返し、可変)ok
@@ -20,7 +20,7 @@
 * 線種指定
 * ${変数名}置換
 
-# howto
+# How to
 ```
 // PDDocument new
 try (PDDocument document = new PDDocument() {
@@ -52,7 +52,7 @@ try (PDDocument document = new PDDocument() {
 }
   
 ```
-# template format
+# Template format
 ```
 resource:
  imageMap: # 画像リソース
@@ -78,8 +78,9 @@ drawMap:
       - [20,30,40,50] # x1=20,y1=30,x2=40,y2=50
 ```
 
-## 
 
-# dependency library
+# Dependency library
 * [pdfbox](https://pdfbox.apache.org)
 * [snakeyaml](https://bitbucket.org/asomov/snakeyaml/wiki/Documentation)
+
+# [Development policy](https://github.com/uchicom/repty/wiki/Development-policy)
