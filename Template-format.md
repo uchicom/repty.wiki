@@ -51,5 +51,16 @@ drawMap:
 #### meta
 #### dlawList
 ##### type
+* line
+* rectangle
+* text
+* image
+* form
+* recordString
+* recordLine
+* recordRectangle
+* offsetString
+* object
+
 ##### key
 ##### values
