@@ -53,7 +53,7 @@ try (PDDocument document = new PDDocument() {
 }
   
 ```
-# Template format
+# [Template format](https://github.com/uchicom/repty/wiki/Template-format) (editing)
 ```
 resource:
  imageMap: # 画像リソース
