@@ -51,16 +51,17 @@ drawMap:
 #### meta
 #### dlawList
 ##### type
-* line
-* rectangle
-* text
-* image
-* form
-* recordString
-* recordLine
-* recordRectangle
-* offsetString
-* object
+* line 線を引く
+* rectangle 矩形を描く
+* text テキストを出力する
+* image 画像ファイルから画像を出力する
+* byteImage byte配列から画像を出力する
+* form 未対応
+* recordString レコードリストを渡して表形式でテキストを出力する
+* recordLine レコードリストを渡して表形式で罫線を出力する
+* recordRectangle レコードリストを渡して表形式で外枠を出力する
+* offsetString レコードリストを渡して、オフセットでテキストを出力する
+* object オブジェクトのテキスト表現を出力する
 
 ##### key
 ##### values
