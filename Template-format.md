@@ -65,3 +65,21 @@ drawMap:
 
 ##### key
 ##### values
+寄せ
+* 水平
+```
+0:左→L eft
+1:中央→C enter
+2:右→R ight
+```
+
+* 垂直
+```
+00下→B ottom
+10中央→M iddle
+20上→T op
+```
+* 組み合わせ
+```
+21→TC
+```
