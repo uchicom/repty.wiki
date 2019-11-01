@@ -27,6 +27,18 @@ resource:
  textMap:
 ```
 ### ttcMap
+* 複数のファイルを指定することが可能
+```
+ ttcMap:
+  msgothic: [C:/Windows/Fonts/msgothic.ttc]
+  msmincho: [C:/Windows/Fonts/msmincho.ttc]
+```
+* jar内のリソースも指定することが可能
+```
+ ttcMap:
+  msgothic: [msgothic.ttc, true]
+  msmincho: [msmincho.ttc, true]
+```
 ### ttfMap
 ### imageMap
 ### lineMap
