@@ -9,8 +9,9 @@
 * maven
 
 ## Release
-* maven central
-
+* [Maven Central Repository](https://search.maven.org/search?q=g:com.uchicom%20AND%20a:repty)
+* Github Release
+ 
 ## Operation check
 * Windows10
 * openjdk
@@ -18,4 +19,4 @@
 * snakeyaml 1.21
 
 ## CI
-* circleci 2.0 (openjdk:10-jdk-browsers)
+* github action
