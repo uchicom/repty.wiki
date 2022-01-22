@@ -1,19 +1,19 @@
 # About
-* This library output pdf by using snakeyaml and pdfbox.
+* This library output pdf by pdfbox at using yaml template.
 
 # Purpose
-* pdfテンプレートを手軽に利用するためのもの。
-* 大量のpdfを出力するためのもの。
+* For easy use of pdf templates.
+* For outputting a large amount of pdf.
 
 # Goal
-* 画像出力ok
-* 線出力(ページ内繰り返し、可変)ok
-* 矩形出力(繰り返し、可変)ok
-* 文字列出力(繰り返し)ok
-* 高速pdf生成(10ページ、500msec以内、1:テンプレートのみ、2:文字列置換,3)
+* 画像出力done
+* 線出力(ページ内繰り返し、可変)done
+* 矩形出力(繰り返し、可変)done
+* 文字列出力(繰り返し)done
+* 高速pdf生成(10ページ、500msec以内、1:テンプレートのみ、2:文字列置換,3:画像含)
 * スレッドセーフ
-* 共通テンプレート(ヘッダやフッタなど)ok
-* 文字列の縦寄せ、横寄せok
+* 共通テンプレート(ヘッダやフッタなど)done
+* 文字列の縦寄せ、横寄せdone
 * 矩形塗りつぶしok、繰り返し未対応
 * 文字列改行ok、英字スペース改行未対応
 * TTCフォント指定(ファイル、リソース) done
