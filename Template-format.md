@@ -40,6 +40,18 @@ resource:
   msmincho: [msmincho.ttc, true]
 ```
 ### ttfMap
+* 複数のファイルを指定することが可能
+```
+ ttfMap:
+  ipagothic: [src/test/resources/ipaexg.ttf]
+  ipamincho: [src/test/resources/ipaexm.ttf]
+```
+* jar内のリソースも指定することが可能
+```
+ ttfMap:
+  msgothic: [ipaexg.ttf, true]
+  msmincho: [ipaexm.ttf, true]
+```
 ### imageMap
 ### lineMap
 ### fontMap
