@@ -53,6 +53,7 @@ drawMap:
  default:
   meta:
    pdRectangle: A4
+   landscape: true
  page1:
  page2:
  header:
